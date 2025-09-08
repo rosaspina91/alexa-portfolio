@@ -1,7 +1,7 @@
 :root {
     --bg: #e0f0ff;
     --text: #222;
-    --primary: #0ea5e9;
+    --primary: #1e46f5;
     --radius: 10px;
 }
 
@@ -128,6 +128,7 @@ p.bio {
     font-size: 1rem;
     cursor: pointer;
     transition: background 0.2s;
+    text-decoration: none;
 }
 
 .btn:hover,
@@ -141,26 +142,47 @@ p.bio {
     grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
     margin: 24px 0;
     list-style: none;
+    padding-left: 0;
 }
-.card .btn {
-    margin-top: 10px;
-    align-self: flex-start;
-}
+
 .card {
-    border: 1px solid #e5e7eb;
-    border-radius: var(--radius);
-    padding: 12px;
-    background: #fff;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.03);
     display: flex;
     flex-direction: column;
+    justify-content: flex-start;
+    height: 100%;
+    position: relative;
+    background-color: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: var(--radius);
+    padding: 8px;
+
+}
+
+.card-btn {
+    display: flex;
+    gap: 10px;
+    margin-top: auto;     
+    margin-bottom: 0;
+    z-index: 1;
+}
+
+
+.card .btn {
+    margin-top: 0;
+    align-self: unset;
+    flex: none;
+    text-decoration: none;
 }
 
 .tags {
     display: flex;
     gap: 8px;
     flex-wrap: wrap;
-    margin-top: 10px;
+    margin-top: 0;
+    padding-top: 8px;
+    border-top: 1px solid #fff;
+    text-align: left;
+    font-size: 10px;
 }
 
 #contact form {
